@@ -1,0 +1,37 @@
+{
+  "name": "nodejs-hw-remeake",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "lint": "eslint src/**/*.js",
+    "start": "node ./src/index.js",
+    "dev": "nodemon src/index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LosanYuriy/nodejs-hw-remeake.git"
+  },
+  "keywords": [],
+  "author": "LOZAN_YURIY <Losanyuriy@gmail.com>",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/LosanYuriy/nodejs-hw-remeake/issues"
+  },
+  "homepage": "https://github.com/LosanYuriy/nodejs-hw-remeake#readme",
+  "description": "",
+  "devDependencies": {
+    "@eslint/js": "^9.2.0",
+    "eslint": "^9.2.0",
+    "globals": "^15.1.0",
+    "nodemon": "^3.1.0",
+    "pino-pretty": "^13.1.1"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.1",
+    "express": "^5.1.0",
+    "mongoose": "^8.17.0",
+    "pino-http": "^10.5.0"
+  }
+}
